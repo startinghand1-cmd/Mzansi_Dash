@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">eRestro</string>
+    <string name="default_notification_channel_id">com.wrteam.erestro</string>
+    <string name="facebook_app_id">808676393656672</string>
+    <string name="fb_login_protocol_scheme">fb808676393656672</string>
+    <string name="facebook_client_token">204673d82b83c0094e863c98b19fe75b</string>
+
+</resources>
